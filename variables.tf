@@ -5,10 +5,10 @@ variable "aws_region" {
 
 variable "aws_type" {
   description = "AWS ec2 type"
-  default = "t3.medium"
+  default = "t3.small"
 }
 
 variable "aws_ami" {
   description = "AWS ami"
-  default = "ami-05266976ec8b353b8"
+  default = "ami-03bb220679d2049ac"
 }
