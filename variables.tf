@@ -1,6 +1,6 @@
 variable "aws_region" {
   description = "AWS region"
-  default = "ap-southeast-1"
+  default = "us-east1"
 }
 
 variable "aws_type" {
