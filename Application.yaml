@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
       - name: project-k8s
-        image: 386381158340.dkr.ecr.us-east-1.amazonaws.com/super-project:latest
+        image: 463646775279.dkr.ecr.us-east-1.amazonaws.com/super-project
         ports:
         - containerPort: 8080  
 
